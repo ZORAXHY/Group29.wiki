@@ -2,7 +2,7 @@ a.
 
 # Iteration1
 
-[it1](https://github.com/ZORAXHY/Group29/blob/master/group%2029%20(1).docx)
+[Iteration1](https://github.com/ZORAXHY/Group29/blob/master/group%2029%20(1).docx)
 
 # Iteration2
 
