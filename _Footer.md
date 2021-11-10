@@ -3,3 +3,4 @@ iteration2[i2](https://github.com/ZORAXHY/Group29/blob/master/%E5%B1%8F%E5%B9%95
 [i2](https://github.com/ZORAXHY/Group29/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20211110145537.png)
  
 register[register](https://github.com/ZORAXHY/Group29/blob/master/risk_register.docx)
+resource needs[resource](https://github.com/ZORAXHY/Group29/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20211110150017.png)
