@@ -8,7 +8,9 @@ a.
 
 [i2](https://github.com/ZORAXHY/Group29/blob/master/group%20292.docx)
 
-# Iteration3[i3](https://github.com/ZORAXHY/Group29/blob/master/group%2029.3docx.docx)
+# Iteration3
+
+[i3](https://github.com/ZORAXHY/Group29/blob/master/group%2029.3docx.docx)
 
 b.
 
