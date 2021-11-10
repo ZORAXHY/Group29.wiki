@@ -8,7 +8,7 @@ a.
 
 b.
 
-# Stakeholder Register
+# Stakeholder Register[stake r](https://github.com/ZORAXHY/Group29/blob/master/group%2029.html)
 
 c.
 
