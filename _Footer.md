@@ -25,7 +25,7 @@ c.
 
 
 [persona1](https://github.com/ZORAXHY/Group29/blob/master/personas1.docx)
-[persona2](https://github.com/ZORAXHY/Group29/blob/master/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202021-09-24%20180434.png)
+[persona2](https://github.com/ZORAXHY/Group29/blob/master/persona2.docx)
 [persona3](https://github.com/ZORAXHY/Group29/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20211110145537.png)
  
 
