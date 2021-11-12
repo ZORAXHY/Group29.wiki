@@ -10,7 +10,7 @@ a.
 
 # Iteration3
 
-[Iteration3](https://github.com/ZORAXHY/Group29/blob/master/group%2029.3docx.docx)
+[Iteration3](https://github.com/ZORAXHY/Group29/blob/master/Iteration3.docx)
 
 b.
 
