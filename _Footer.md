@@ -40,7 +40,7 @@ e.
 
 # Github boards
 
-[Github boards](https://github.com/ZORAXHY/Group29/blob/master/eit.png)
+[Github boards](https://github.com/ZORAXHY/Group29/projects/1)
 
 
 f.
