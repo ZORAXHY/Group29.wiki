@@ -16,7 +16,7 @@ b.
 
 # Stakeholder Register
 
-[Stakeholder Register](https://github.com/ZORAXHY/Group29/blob/master/group%2029.html)
+[Stakeholder Register](https://github.com/ZORAXHY/Group29/blob/master/Welcome%20file%20(1).html)
 
 c.
 
