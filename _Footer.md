@@ -47,7 +47,7 @@ f.
 
 # Resource Requirement List 
 
-[Resource Requirement List](https://github.com/ZORAXHY/Group29/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20211110150017.png)
+[Resource Requirement List](https://github.com/ZORAXHY/Group29/blob/master/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202021-11-12%20150430.png)
 
 
 g.
