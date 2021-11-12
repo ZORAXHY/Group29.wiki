@@ -61,5 +61,5 @@ h.
 
 # User Acceptance Test Results templates
 
-[User Acceptance Test Results templates](https://github.com/ZORAXHY/Group29/blob/master/User%20Acceptance%20Tests(1).xlsx)
+[User acceptance Test Results templates](https://github.com/ZORAXHY/group--29/wiki)
 
